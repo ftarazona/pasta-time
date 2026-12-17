@@ -1,12 +1,12 @@
 [
     {
-        "name": "structure",
+        "name": "srcU2A",
         "autonext": false,
         "tabs": 2,
         "method": "simpleinput"
     },
     {
-        "name": "dest",
+        "name": "dstU2A",
         "autonext": false,
         "tabs": 4,
         "method": "simpleinput"

@@ -1,9 +1,9 @@
 {
-    "structure":  [
+    "srcU2A":  [
         [".s-h1", 0], 
         [".s-field-input", 0]
     ],
-    "dest":  [
+    "dstU2A":  [
         [".s-h1", 0], 
         [".s-field-input", 3]
     ],

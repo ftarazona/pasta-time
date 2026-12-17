@@ -12,6 +12,8 @@ class AidaContentStore extends ContentStore {
             return "Facture";
         } else if(content.objectType === "reception") {
             return "Réception";
+        } else if(content.objectType === "shipping") {
+            return "Livraison";
         } else {
             return "Inconnu";
         }
@@ -22,6 +24,9 @@ class AidaContentStore extends ContentStore {
             const nTransactions = content.transactions.length;
             return `${nTransactions} transactions`;
         } else if(content.objectType === "reception") {
+            const nLines = content.lines.length;
+            return `${nLines} lignes`;
+        } else if(content.objectType === "shipping") {
             const nLines = content.lines.length;
             return `${nLines} lignes`;
         } else {
@@ -128,6 +133,11 @@ class AidaEngine extends Engine {
 
             await this.loadPlan("reception_plan.json");
             await this.loadPaths("reception_paths.json");
+
+        } else if(objectType === "shipping") {
+
+            await this.loadPlan("shipping_plan.json");
+            await this.loadPaths("shipping_paths.json");
 
         }
 

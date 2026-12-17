@@ -5,23 +5,23 @@
     ],
     "supplier":  [
         [".s-h1", 0], 
-        [".s-field-input", 3]
+        [".s-field-input", 2]
     ],
     "date":       [
         [".s-h1", 0], 
-        [".s-field-input", 4]
+        [".s-field-input", 3]
     ],
     "deliveryNumber":  [
         [".s-h1", 0], 
-        [".s-field-input", 5]
+        [".s-field-input", 4]
     ],
     "dnDate":   [
         [".s-h1", 0], 
-        [".s-field-input", 6]
+        [".s-field-input", 5]
     ],
     "origin":   [
         [".s-h1", 0], 
-        [".s-field-input", 7]
+        [".s-field-input", 6]
     ],
 
     "category":   [

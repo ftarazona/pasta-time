@@ -104,7 +104,7 @@ class Engine {
                 await this[method]();
             } 
             catch(err) {
-                alert("Engine: Error while executing method", method, ":", err);
+                alert(`Engine: Error while executing method ${method} : ${err}`);
             }
 
         } else if(type === Messaging.REQUEST_INFO_UPDATE) {
@@ -228,7 +228,7 @@ class Engine {
         this.cursor.increment(!field.autonext);
         if(field.autonext) {
             await sleep(100);
-            await this.enterInput();
+            await this.enter();
         }
     }
 

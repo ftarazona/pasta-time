@@ -40,14 +40,14 @@
         "list": [
             {
                 "name": "category",
-                "autonext": true,
+                "autonext": false,
                 "tabs": 2,
                 "delay": 300,
                 "method": "simpleinput"
             },
             {
                 "name": "quantity",
-                "autonext": true,
+                "autonext": false,
                 "tabs": 1,
                 "method": "simpleinput"
             },
